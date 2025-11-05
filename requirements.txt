@@ -1,0 +1,2 @@
+# python -m pip install "mcp[cli]"
+# python -m pip install pytest-asyncio
